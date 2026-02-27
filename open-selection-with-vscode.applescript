@@ -2,12 +2,12 @@
 
 # Required parameters:
 # @raycast.schemaVersion 1
-# @raycast.title Open Selection with VSCode
+# @raycast.title Open Selection With VSCode
 # @raycast.mode silent
 # @raycast.packageName Finder Utilities
 
 # Optional parameters:
-# @raycast.icon https://raw.githubusercontent.com/mikukko/iconset/master/vscode.png
+# @raycast.icon https://camo.githubusercontent.com/71837db45b40028f016c19ed53d2a860ed7fa76c84b70d9ab304ac3ed5ab32c7/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f76697375616c73747564696f636f64652e737667
 # @raycast.author Mikukko
 # @raycast.authorURL https://raycast.com/Mikukko
 
